@@ -1,5 +1,3 @@
-# Builds the GitHub stats cards for the profile README once a day.
-# Run it by hand from the Actions tab the first time.
 name: Profile summary cards
 
 on:
