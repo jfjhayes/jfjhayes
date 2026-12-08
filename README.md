@@ -23,26 +23,25 @@
 ### Languages and tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,matlab,latex,git,github,linux,vscode,pytorch&theme=dark" alt="Languages and tools" />
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" /></a>
+  <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab&theme=dark" alt="MATLAB" /></a>
+  <a href="https://www.latex-project.org/"><img src="https://skillicons.dev/icons?i=latex&theme=dark" alt="LaTeX" /></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /></a>
+  <a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" /></a>
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-  <img src="assets/badges/stonesoup.svg" alt="Stone Soup" />
-  <img src="assets/badges/pettingzoo.svg" alt="PettingZoo" />
-  <img src="https://img.shields.io/badge/rasterio-3A7A3A?style=flat-square" alt="rasterio" />
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" />
-  <img src="https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white" alt="Conda" />
-  <img src="https://img.shields.io/badge/Overleaf-47A141?style=flat-square&logo=overleaf&logoColor=white" alt="Overleaf" />
-  <img src="assets/badges/gnuradio.svg" alt="GNU Radio" />
-</p>
-
-### GitHub stats
-
-<!-- Cards are built each day by .github/workflows/profile-cards.yml -->
-<p align="center">
-  <img height="165" src="profile-summary-card-output/transparent/3-stats.svg" alt="GitHub stats" />
-  <img height="165" src="profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Most commit language" />
+  <a href="https://numpy.org/"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /></a>
+  <a href="https://scipy.org/"><img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" /></a>
+  <a href="https://github.com/dstl/Stone-Soup"><img src="assets/badges/stonesoup.svg" alt="Stone Soup" /></a>
+  <a href="https://pettingzoo.farama.org/"><img src="assets/badges/pettingzoo.svg" alt="PettingZoo" /></a>
+  <a href="https://rasterio.readthedocs.io/"><img src="https://img.shields.io/badge/rasterio-3A7A3A?style=flat-square" alt="rasterio" /></a>
+  <a href="https://pytest.org/"><img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" /></a>
+  <a href="https://docs.astral.sh/ruff/"><img src="https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black" alt="Ruff" /></a>
+  <a href="https://docs.conda.io/"><img src="https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white" alt="Conda" /></a>
+  <a href="https://www.overleaf.com/"><img src="https://img.shields.io/badge/Overleaf-47A141?style=flat-square&logo=overleaf&logoColor=white" alt="Overleaf" /></a>
+  <a href="https://www.gnuradio.org/"><img src="assets/badges/gnuradio.svg" alt="GNU Radio" /></a>
 </p>
