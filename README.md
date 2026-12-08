@@ -18,8 +18,7 @@
 ### About me
 
 - PhD researcher in the Aerospace Sensing & Autonomy Research Group, James Watt School of Engineering, University of Glasgow, studying the coordination and management of air-launched effects. My interests are in UAS, radar, sensor fusion, game theory, and MARL. 
-- Advisor to [GU Rocketry](https://www.gurocketry.co.uk/), the University of Glasgow's student rocketry team.
-- I teach and demonstrate on ENG5062 Navigation Systems 5, ENG5072 Radar & Electro-Optic Systems 5, ENG4012 Aerospace Systems Design Project 4, ENG4200 AI & ML 4, ENG2083 Introduction to Programming 2, and others. 
+- I teach and demonstrate on ENG5062 Navigation Systems 5, ENG5072 Radar & Electro-Optic Systems 5, ENG4012 Aerospace Systems Design Project 4, ENG4200 AI & ML 4, ENG2083 Introduction to Programming 2, and others. I am also an advisor at [GU Rocketry](https://www.gurocketry.co.uk/), the University of Glasgow's student rocketry team.
 
 ### Languages and tools
 
