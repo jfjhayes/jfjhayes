@@ -1,7 +1,7 @@
 <!-- GitHub profile README for James Hayes (jfjhayes). -->
 
 <h1 align="center">James Hayes</h1>
-<h3 align="center">PhD researcher in Applied Autonomy @ UofG </h3>
+<h3 align="center">PhD researcher in Applied Autonomy</h3>
 
 <p align="center">
   <a href="https://www.gla.ac.uk/pgrs/jameshayes/"><img src="https://img.shields.io/badge/University%20of%20Glasgow-James%20Watt%20School%20of%20Engineering-003865?style=flat" alt="University of Glasgow" /></a>
@@ -17,8 +17,10 @@
 
 ### About me
 
-- PhD researcher in the Aerospace Sensing & Autonomy Research Group, James Watt School of Engineering, University of Glasgow, studying the coordination and management of air-launched effects. My interests are in UAS, radar, sensor fusion, game theory, and MARL. 
-- I teach and demonstrate on ENG5062 Navigation Systems 5, ENG5072 Radar & Electro-Optic Systems 5, ENG4012 Aerospace Systems Design Project 4, ENG4200 AI & ML 4, ENG2083 Introduction to Programming 2, and others. I am also an advisor at [GU Rocketry](https://www.gurocketry.co.uk/), the University of Glasgow's student rocketry team.
+- PhD researcher in the Aerospace Sensing & Autonomy Research Group, James Watt School of Engineering, University of Glasgow, studying the coordination and management of air-launched effects.
+- My interests are in UAS, radar, sensor fusion, game theory, and MARL. 
+- I teach and demonstrate on ENG5062 Navigation Systems 5, ENG5072 Radar & Electro-Optic Systems 5, ENG4012 Aerospace Systems Design Project 4, ENG4200 AI & ML 4, ENG2083 Introduction to Programming 2, and others.
+- I am also an advisor at [GU Rocketry](https://www.gurocketry.co.uk/), the University of Glasgow's student rocketry team.
 
 ### Languages and tools
 
@@ -27,7 +29,6 @@
   <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab&theme=dark" alt="MATLAB" /></a>
   <a href="https://www.latex-project.org/"><img src="https://skillicons.dev/icons?i=latex&theme=dark" alt="LaTeX" /></a>
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></a>
   <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></a>
   <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /></a>
   <a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" /></a>
