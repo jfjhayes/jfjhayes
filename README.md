@@ -3,12 +3,7 @@
 
 <p align="center">
   <a href="https://www.gla.ac.uk/pgrs/jameshayes/"><img src="https://img.shields.io/badge/University%20of%20Glasgow-James%20Watt%20School%20of%20Engineering-003865?style=flat" alt="University of Glasgow" /></a>
-</p>
-
-<p align="center">
   <a href="https://www.aerosociety.com/"><img src="https://img.shields.io/badge/RAeS-00205B?style=flat" alt="RAeS" /></a>
-  <a href="https://www.theiet.org/"><img src="https://img.shields.io/badge/IET-00205B?style=flat" alt="IET" /></a>
-  <a href="https://www.ieee.org/"><img src="https://img.shields.io/badge/IEEE-00205B?style=flat" alt="IEEE" /></a>
   <a href="https://ieee-aess.org/"><img src="https://img.shields.io/badge/AESS-00205B?style=flat" alt="AESS" /></a>
 </p>
 
